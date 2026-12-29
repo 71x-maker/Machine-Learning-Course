@@ -106,12 +106,6 @@ Accuracy = **0.9545** (ถ้าตอบ N ทุกครั้งจะได
 ## นำไปใช้ต่อ
 อาจใช้เป็นตัวคัดกรองเบื้องต้นในเครื่องติดตามหัวใจ แล้วให้แพทย์ตรวจซ้ำ ยังไม่ควรใช้วินิจฉัยเอง ถ้าจะทำให้ดีขึ้นอาจลอง Random Forest หรือ 1D-CNN และเพิ่มข้อมูลคลาส S กับ F
 
-## วิธีรัน
-```
-python -m venv .venv
-.venv\Scripts\python -m pip install pandas numpy scikit-learn matplotlib kagglehub ipykernel
-```
-เปิด `ecg_decision_tree.ipynb` ใน VS Code เลือก kernel `.venv` แล้วรันทีละเซลล์จากบนลงล่าง (ครั้งแรกจะดาวน์โหลดข้อมูลจาก Kaggle)
 
 ## ไฟล์ในโฟลเดอร์
 - `ecg_decision_tree.ipynb` โค้ดทั้งหมด

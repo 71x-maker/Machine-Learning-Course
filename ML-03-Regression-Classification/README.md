@@ -3,7 +3,6 @@
 
 งานนี้ลองใช้ Decision Tree ดูว่าการเต้นของหัวใจแต่ละครั้งเป็นแบบปกติหรือผิดปกติแบบไหน จากสัญญาณ ECG ที่วัดผ่านขั้วไฟฟ้า ถึงหัวข้อจะมีคำว่า Regression แต่งานนี้เป็น Classification เพราะคำตอบเป็นกลุ่ม ไม่ใช่ตัวเลขต่อเนื่อง จึงไม่ได้ใช้ RMSE
 
-การจำแนกแบบนี้สำคัญเพราะสัญญาณหัวใจมีจำนวนมาก ถ้ามีโมเดลช่วยคัดช่วงที่น่าสงสัยออกมาก่อน คนตรวจก็ทำงานได้เร็วขึ้น
 
 ## ข้อมูลที่ใช้
 ชุด MIT-BIH จาก [Kaggle: ECG Heartbeat Categorization](https://www.kaggle.com/datasets/shayanfazeli/heartbeat)
@@ -105,13 +104,6 @@ Accuracy = **0.9545** (ถ้าตอบ N ทุกครั้งจะได
 
 ## นำไปใช้ต่อ
 อาจใช้เป็นตัวคัดกรองเบื้องต้นในเครื่องติดตามหัวใจ แล้วให้แพทย์ตรวจซ้ำ ยังไม่ควรใช้วินิจฉัยเอง ถ้าจะทำให้ดีขึ้นอาจลอง Random Forest หรือ 1D-CNN และเพิ่มข้อมูลคลาส S กับ F
-
-## วิธีรัน
-```
-python -m venv .venv
-.venv\Scripts\python -m pip install pandas numpy scikit-learn matplotlib kagglehub ipykernel
-```
-เปิด `ecg_decision_tree.ipynb` ใน VS Code เลือก kernel `.venv` แล้วรันทีละเซลล์จากบนลงล่าง (ครั้งแรกจะดาวน์โหลดข้อมูลจาก Kaggle)
 
 ## ไฟล์ในโฟลเดอร์
 - `ecg_decision_tree.ipynb` โค้ดทั้งหมด
